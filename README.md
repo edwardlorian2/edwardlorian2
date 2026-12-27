@@ -31,10 +31,10 @@ I build lightweight, deterministic 2D pixel VFX generators, Godot 4 `.gdshader` 
 
 - **Indie 2D Studio Mega Pack v2.4** (`210` PNG FX sheets, `30` Godot 4 shaders, `96` 16-bit WAV SFX, `3` offline HTML5 Pro studios):
   - itch.io (PayPal / Card, until Jan 5, 2027 at 18:00 UTC): https://edwardlorian.itch.io/indie-2d-studio-mega-pack
-  - Gumroad (Apple Pay / Card / Regional PPP, code `STARTER25`): https://lorialck.gumroad.com/l/indie-2d-fx-bundle/STARTER25
+  - Gumroad (PayPal / Apple Pay / Card / Regional PPP, code `STARTER25`): https://lorialck.gumroad.com/l/indie-2d-fx-bundle/STARTER25
 - **RPG Maker MV/MZ Pixel Battle FX & Synced Retro SE Pack v1.1** (`195` native `5x192` sheets across `65` JRPG skills, `108` `.OGG`/`.M4A` SE pairs, offline HTML GUI `Animations.json` Merger):
   - itch.io (PayPal / Card): https://edwardlorian.itch.io/rpg-maker-mv-mz-pixel-battle-fx-se-pack
-  - Gumroad (Apple Pay / Card / Regional PPP, code `STARTER25`): https://lorialck.gumroad.com/l/rpg-maker-mv-mz-battle-fx-se-pack/STARTER25
+  - Gumroad (PayPal / Apple Pay / Card / Regional PPP, code `STARTER25`): https://lorialck.gumroad.com/l/rpg-maker-mv-mz-battle-fx-se-pack/STARTER25
 
 ---
 
