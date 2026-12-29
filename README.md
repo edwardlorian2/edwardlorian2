@@ -20,7 +20,7 @@ I build lightweight, deterministic 2D pixel VFX generators, Godot 4 `.gdshader` 
 ## Free Open-Source & CC0 Godot 4 / Unity 2D Downloads
 
 - **MIT Godot 4 Addon (`2D Boss Juice Lite` v1.1.0):** Frame-accurate `90ms` hitstop (`ignore_time_scale = true` + selective per-node pausing), `CameraPunch2D`, `BossJuiceSprite`, and `AtlasUVSafeSprite` + 3 pure-math `.gdshader` files -> https://github.com/edwardlorian2/godot-2d-boss-juice-lite
-- **Free `$0+` CC0 Godot 4.3 Atlas UV-Safe Outline + Hit-Flash Shader ZIP (Gumroad):** Stops sprite-sheet neighbor bleeding with 0 `custom_samplers` warnings -> https://lorialck.gumroad.com/l/atlas-uv-safe-outline-godot4
+- **CC0 Godot 4.3 Atlas UV-Safe Outline + Hit-Flash Shader:** Open-source GitHub repo: https://github.com/edwardlorian2/godot-4-atlas-uv-safe-outline | Free `$0+` ZIP on Gumroad: https://lorialck.gumroad.com/l/atlas-uv-safe-outline-godot4
 - **Free `$0+` CC0 90ms Hitstop + Hit-Flash Mini-Kit (Godot 4 & Unity 2D, Gumroad):** https://lorialck.gumroad.com/l/2d-hitstop-minikit
 - **Free `$0+` CC0 RPG Maker MV/MZ Battle FX Sampler (8 native `5x192` sheets + 6 audio files, Gumroad):** https://lorialck.gumroad.com/l/rpg-maker-battle-fx-free-sampler
 - **Free 95-File CC0 Boss FX + 20 WAV SFX + 5 Godot 4 Shaders Starter Pack (itch.io):** https://edwardlorian.itch.io/free-2d-boss-fx-wav-godot-pack
@@ -29,11 +29,11 @@ I build lightweight, deterministic 2D pixel VFX generators, Godot 4 `.gdshader` 
 
 ## Full Offline Pro Suites (Winter Sale `-25%` = `$9.74`, Regular `$12.99`)
 
-- **Indie 2D Studio Mega Pack v2.4** (`210` PNG FX sheets, `30` Godot 4 shaders, `96` 16-bit WAV SFX, `3` offline HTML5 Pro studios):
+- **Indie 2D Studio Mega Pack v2.4** (`210` PNG FX/shatter sheets (150 Pixel VFX + 60 Shatters), `96` 16-bit WAV SFX, `30` Godot 4.3 shaders, full Godot 4.3 addon, `15` Unity 2D shaders/scripts, `3` offline HTML5 Pro studios, `367` files total):
   - itch.io (PayPal / Card, until Jan 5, 2027 at 18:00 UTC): https://edwardlorian.itch.io/indie-2d-studio-mega-pack
   - Gumroad (PayPal / Apple Pay / Card / Regional PPP, code `STARTER25`): https://lorialck.gumroad.com/l/indie-2d-fx-bundle/STARTER25
-- **RPG Maker MV/MZ Pixel Battle FX & Synced Retro SE Pack v1.1** (`195` native `5x192` sheets across `65` JRPG skills, `108` `.OGG`/`.M4A` SE pairs, offline HTML GUI `Animations.json` Merger):
-  - itch.io (PayPal / Card): https://edwardlorian.itch.io/rpg-maker-mv-mz-pixel-battle-fx-se-pack
+- **RPG Maker MV/MZ Pixel Battle FX & Synced Retro SE Pack v1.1** (`195` native `5x192px` sheets across `65` FX x 3 palettes, `108` synced `.OGG`/`.M4A` SEs (`216` audio files) & Zero-Node Visual GUI Merger):
+  - itch.io (PayPal / Card, until Jan 5, 2027 at 18:00 UTC): https://edwardlorian.itch.io/rpg-maker-mv-mz-pixel-battle-fx-se-pack
   - Gumroad (PayPal / Apple Pay / Card / Regional PPP, code `STARTER25`): https://lorialck.gumroad.com/l/rpg-maker-mv-mz-battle-fx-se-pack/STARTER25
 
 ---
